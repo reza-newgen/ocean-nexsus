@@ -1,0 +1,87 @@
+<mat-toolbar class="topbar">
+  <div class="brand" routerLink="/">
+    <img src="assets/images/logo.jpeg" alt="Logo" class="logo-img" />
+  </div>
+
+  <div class="desktop-nav">
+    <a mat-button class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+
+    <button mat-button class="nav-link" [matMenuTriggerFor]="aboutMenu">About</button>
+    <mat-menu #aboutMenu="matMenu">
+      <a mat-menu-item class="submenu-item" routerLink="/about">Company Info</a>
+      <a mat-menu-item class="submenu-item" routerLink="/about" fragment="certifications">Certifications</a>
+    </mat-menu>
+
+    <button
+      mat-button
+      class="nav-link"
+      #ipmMenuTrigger="matMenuTrigger"
+      [matMenuTriggerFor]="ipmMenu"
+      (mouseenter)="openIpmMenu(ipmMenuTrigger)"
+      (mouseleave)="scheduleCloseIpmMenu(ipmMenuTrigger)">
+      Smart Integrated Pest Management
+    </button>
+
+    <mat-menu #ipmMenu="matMenu" panelClass="mega-menu" [overlapTrigger]="false">
+      <div
+        class="menu-panel"
+        (mouseenter)="cancelCloseIpmMenu()"
+        (mouseleave)="scheduleCloseIpmMenu(ipmMenuTrigger)">
+
+        <div class="menu-column">
+          <div class="menu-heading">Our Solutions</div>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management">Overview</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/crawling-insects-control">Crawling Insects Control</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/rodents-control">Rodents Control</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/flying-insects-control">Flying Insects Control</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/termite-control">Termite Control</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/stray-animal-and-reptile-control">Stray Animal & Reptile Control</a>
+        </div>
+
+        <div class="menu-column">
+          <div class="menu-heading">Pest Library</div>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/cockroaches">Cockroaches</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/bed-bugs">Bed Bugs</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/flies">Flies</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/mosquitoes">Mosquitoes</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/rats">Rats</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-integrated-pest-management/termite">Termite</a>
+        </div>
+      </div>
+    </mat-menu>
+
+    <button
+      mat-button
+      class="nav-link"
+      #wasteMenuTrigger="matMenuTrigger"
+      [matMenuTriggerFor]="wasteMenu"
+      (mouseenter)="openWasteMenu(wasteMenuTrigger)"
+      (mouseleave)="scheduleCloseWasteMenu(wasteMenuTrigger)">
+      Smart Waste Compactors
+    </button>
+
+    <mat-menu #wasteMenu="matMenu" panelClass="mega-menu" [overlapTrigger]="false">
+      <div
+        class="menu-panel simple"
+        (mouseenter)="cancelCloseWasteMenu()"
+        (mouseleave)="scheduleCloseWasteMenu(wasteMenuTrigger)">
+
+        <div class="menu-column">
+          <div class="menu-heading">Our Solutions</div>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-waste-compactors">Overview</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-waste-compactors/smart-underground-waste-compactor">Smart Underground Waste Compactor</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-waste-compactors/static-compactor">Static Compactor</a>
+          <a mat-menu-item class="submenu-item" routerLink="/smart-waste-compactors/smart-waste-bin">Smart Waste Bin</a>
+        </div>
+      </div>
+    </mat-menu>
+
+    <a mat-button class="nav-link" routerLink="/public-health" routerLinkActive="active">Public Health</a>
+    <a mat-button class="nav-link" routerLink="/air-quality-management" routerLinkActive="active">Air Quality</a>
+    <a mat-raised-button class="contact-btn" color="primary" routerLink="/contact">Contact</a>
+  </div>
+
+  <button mat-icon-button class="mobile-btn" (click)="mobileOpen.set(!mobileOpen())">
+    <mat-icon>menu</mat-icon>
+  </button>
+</mat-toolbar>

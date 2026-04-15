@@ -1,0 +1,30 @@
+<section class="hero">
+  <div class="content">
+    <p class="eyebrow">{{ eyebrow() }}</p>
+    <h1>{{ title() }}</h1>
+    <p class="subtitle">{{ subtitle() }}</p>
+
+    <div class="actions">
+      <a
+        mat-raised-button
+        color="primary"
+        class="hero-primary-btn"
+        [routerLink]="primaryRoute()"
+      >
+        {{ primaryLabel() }}
+      </a>
+
+      <a
+        mat-stroked-button
+        class="hero-secondary-btn"
+        [routerLink]="secondaryRoute()"
+      >
+        {{ secondaryLabel() }}
+      </a>
+    </div>
+  </div>
+
+  <div class="visual">
+    <img [src]="image()" [alt]="title()" />
+  </div>
+</section>

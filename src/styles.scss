@@ -1,0 +1,186 @@
+@use '@angular/material' as mat;
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Roboto, Arial, sans-serif;
+  background: #f6f8fb;
+  color: #102131;
+  overflow-x: hidden;
+}
+
+body {
+  min-width: 320px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+@media (min-width: 768px) {
+  .container {
+    padding: 24px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    padding: 32px;
+  }
+}
+
+h1 {
+  font-size: clamp(1.8rem, 5vw, 3.5rem);
+}
+
+h2 {
+  font-size: clamp(1.4rem, 4vw, 2rem);
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Overlay fix */
+.cdk-overlay-container,
+.cdk-global-overlay-wrapper {
+  z-index: 2000 !important;
+}
+
+.cdk-overlay-pane {
+  max-width: 100vw !important;
+  z-index: 2001 !important;
+}
+
+/* Select dropdown only */
+.mat-mdc-select-panel {
+  max-height: 260px !important;
+  overflow-y: auto !important;
+  border-radius: 12px !important;
+  padding: 6px 0 !important;
+}
+
+/* Mega menu main panel */
+.mat-mdc-menu-panel.mega-menu {
+  min-width: auto !important;
+  max-width: none !important;
+  overflow: hidden !important;
+  border-radius: 16px !important;
+  box-shadow: 0 14px 32px rgba(16, 33, 49, 0.16) !important;
+  background: #ffffff !important;
+  padding: 0 !important;
+  margin-top: 0 !important;
+}
+
+/* Standard small dropdowns */
+.mat-mdc-menu-panel:not(.mega-menu) {
+  min-width: 220px !important;
+  max-width: 280px !important;
+  overflow: hidden !important;
+  border-radius: 14px !important;
+  box-shadow: 0 14px 32px rgba(16, 33, 49, 0.14) !important;
+  background: #ffffff !important;
+  padding: 6px 0 !important;
+}
+
+/* Mega menu inner layout */
+.mega-menu .mat-mdc-menu-content {
+  padding: 0 !important;
+}
+
+.mega-menu .menu-panel {
+  display: flex;
+  gap: 36px;
+  padding: 22px 24px;
+  min-width: 520px;
+  max-width: 700px;
+  background: #ffffff;
+}
+
+.mega-menu .menu-panel.simple {
+  min-width: 280px;
+  max-width: 320px;
+}
+
+/* Standard menu content */
+.mat-mdc-menu-content {
+  padding: 0 !important;
+}
+
+/* Menu items */
+.mat-mdc-menu-item {
+  white-space: normal !important;
+  word-break: break-word !important;
+  line-height: 1.4 !important;
+  min-height: 44px !important;
+  font-size: 14px;
+  color: #203040 !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.mat-mdc-menu-item:hover {
+  background: #f4f8ff !important;
+  color: #0b5ed7 !important;
+}
+
+.menu-heading {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #0b5ed7;
+}
+
+/* Mobile mega menu */
+@media (max-width: 768px) {
+  .mega-menu .menu-panel {
+    min-width: 280px;
+    max-width: 92vw;
+    gap: 20px;
+    padding: 18px;
+    flex-direction: column;
+  }
+
+  .mega-menu .menu-panel.simple {
+    min-width: 260px;
+    max-width: 92vw;
+  }
+}
+
+.cdk-overlay-container,
+.cdk-global-overlay-wrapper {
+  z-index: 2000 !important;
+}
+
+.cdk-overlay-pane {
+  z-index: 2001 !important;
+  max-width: 100vw !important;
+}
+
+.mat-mdc-select-panel {
+  max-height: 260px !important;
+  overflow-y: auto !important;
+  border-radius: 12px !important;
+  padding: 6px 0 !important;
+}

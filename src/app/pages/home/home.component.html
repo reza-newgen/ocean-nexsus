@@ -1,0 +1,88 @@
+<app-hero-banner
+  [eyebrow]="data.hero.eyebrow"
+  [title]="data.hero.title"
+  [subtitle]="data.hero.subtitle"
+  [primaryLabel]="data.hero.primaryCta"
+  [secondaryLabel]="data.hero.secondaryCta"
+  [image]="data.hero.image"
+></app-hero-banner>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Key Expertise"
+    title="From pests to waste, we help keep operations clean, safe, and efficient"
+    subtitle="This mirrors the credibility and stats-focused section of the reference website."
+  ></app-section-title>
+
+  <div class="stats-grid">
+    @for (stat of data.stats; track stat.label) {
+      <app-stat-card [value]="stat.value" [label]="stat.label"></app-stat-card>
+    }
+  </div>
+</section>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Our Offerings"
+    title="Environmental Services Across Saudi Arabia"
+    subtitle="The home page follows the same visual pattern: service cards with image, summary, and CTA."
+  ></app-section-title>
+
+  <div class="services-grid">
+    @for (service of data.services; track service.title) {
+      <app-service-card
+        [title]="service.title"
+        [description]="service.description"
+        [image]="service.image"
+        [route]="service.route"
+      ></app-service-card>
+    }
+  </div>
+</section>
+
+<section class="container split-section">
+  <div>
+    <app-section-title
+      eyebrow="Sustainability Solutions"
+      title="Sustainability Driven Environmental Services"
+      subtitle="Use this section for your Vision 2030 story, environmental commitments, and technical capabilities."
+    ></app-section-title>
+    <p>
+      Replace this dummy paragraph with your company’s real sustainability story, value proposition, and local operational expertise.
+    </p>
+    <p>
+      The original site uses a strong image with descriptive corporate copy, so this section is built to be easy to update later.
+    </p>
+  </div>
+  <img src="assets/images/vision.jpg" alt="Vision section" />
+</section>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Why Choose Us"
+    title="Trusted portfolio backed by field expertise"
+    subtitle="This reflects the trust, standards, and operational capability sections from the source website."
+  ></app-section-title>
+
+  <div class="features-grid">
+    @for (item of data.strengths; track item.title) {
+      <app-feature-card [title]="item.title" [description]="item.description"></app-feature-card>
+    }
+  </div>
+</section>
+
+<section class="container news-placeholder">
+  <app-section-title
+    eyebrow="News & Insights"
+    title="Latest happenings"
+    subtitle="Keep this placeholder or replace it with a blog carousel, company updates, or announcements later."
+  ></app-section-title>
+  <div class="news-box">News cards placeholder</div>
+</section>
+
+<app-contact-strip
+  eyebrow="Ready to improve your facility’s safety and cleanliness?"
+  title="Speak with specialists for pest control, waste systems, or environmental support"
+  subtitle="Replace this CTA with your real phone, WhatsApp, or contact workflow later."
+  actionLabel="Request Call Back"
+></app-contact-strip>

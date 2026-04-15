@@ -1,0 +1,29 @@
+<app-hero-banner
+  eyebrow="Public Health"
+  title="Public health support services for safer communities and facilities"
+  subtitle="A dedicated service page built with the same reusable layout and Angular Material components."
+  primaryLabel="Contact Team"
+  secondaryLabel="View Services"
+  image="assets/images/service-health.jpg"
+></app-hero-banner>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Support Areas"
+    title="Programs built for field execution and reporting"
+    subtitle="Keep these sections and swap the dummy content with your actual public health offerings later."
+  ></app-section-title>
+
+  <div class="grid">
+    @for (item of offerings; track item.title) {
+      <app-feature-card [title]="item.title" [description]="item.description"></app-feature-card>
+    }
+  </div>
+</section>
+
+<app-contact-strip
+  eyebrow="Need public health support?"
+  title="Connect with our operations team"
+  subtitle="Use this block as the main CTA for service enquiries."
+  actionLabel="Get In Touch"
+></app-contact-strip>

@@ -1,0 +1,29 @@
+<app-hero-banner
+  eyebrow="Air Quality Management"
+  title="Advanced Air Quality Monitoring Services"
+  subtitle="A service-detail page with hero, solution blocks, and CTA, matching the overall structure of the reference site."
+  primaryLabel="Contact Us"
+  secondaryLabel="Get Proposal"
+  image="assets/images/service-air.jpg"
+></app-hero-banner>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Key Solutions"
+    title="Our core AQM solutions"
+    subtitle="Precision monitoring tailored for compliance and operational insight."
+  ></app-section-title>
+
+  <div class="grid">
+    @for (item of solutions; track item.title) {
+      <app-feature-card [title]="item.title" [description]="item.description"></app-feature-card>
+    }
+  </div>
+</section>
+
+<app-contact-strip
+  eyebrow="Need monitoring support?"
+  title="Talk to our environmental team"
+  subtitle="Replace this with your proposal request workflow later."
+  actionLabel="Contact Team"
+></app-contact-strip>

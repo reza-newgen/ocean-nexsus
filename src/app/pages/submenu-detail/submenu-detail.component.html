@@ -1,0 +1,38 @@
+<app-hero-banner
+  [eyebrow]="data.eyebrow"
+  [title]="data.title"
+  [subtitle]="data.subtitle"
+  primaryLabel="Request Consultation"
+  secondaryLabel="Get Site Visit"
+  [image]="data.image"
+></app-hero-banner>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Service Overview"
+    [title]="data.sectionTitle"
+    [subtitle]="data.sectionSubtitle"
+  ></app-section-title>
+
+  <div class="grid">
+    @for (item of data.features; track item.title) {
+      <app-feature-card [title]="item.title" [description]="item.description"></app-feature-card>
+    }
+  </div>
+</section>
+
+<section class="container process-box">
+  <app-section-title
+    eyebrow="How We Work"
+    [title]="data.processTitle"
+    subtitle="This is dummy content designed so you can replace it with the exact service details later."
+  ></app-section-title>
+  <p>{{ data.processText }}</p>
+</section>
+
+<app-contact-strip
+  eyebrow="Need more details?"
+  [title]="'Talk to our team about ' + data.title"
+  subtitle="Replace this CTA with your WhatsApp, phone number, or form integration."
+  actionLabel="Contact Us"
+></app-contact-strip>

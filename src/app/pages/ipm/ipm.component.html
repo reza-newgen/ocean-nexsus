@@ -1,0 +1,29 @@
+<app-hero-banner
+  eyebrow="Smart Integrated Pest Management"
+  title="Modern pest management programs for commercial facilities"
+  subtitle="Designed to mirror a service-focused landing page with clear value blocks and strong CTA."
+  primaryLabel="Book Inspection"
+  secondaryLabel="Request Proposal"
+  image="assets/images/service-ipm.jpg"
+></app-hero-banner>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Our Process"
+    title="Inspection, prevention, treatment, and reporting"
+    subtitle="Use these cards to describe your real IPM workflow later."
+  ></app-section-title>
+
+  <div class="grid">
+    @for (item of offerings; track item.title) {
+      <app-feature-card [title]="item.title" [description]="item.description"></app-feature-card>
+    }
+  </div>
+</section>
+
+<app-contact-strip
+  eyebrow="Need site support?"
+  title="Schedule a pest management assessment"
+  subtitle="Swap this with your real booking action."
+  actionLabel="Schedule Visit"
+></app-contact-strip>

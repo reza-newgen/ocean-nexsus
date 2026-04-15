@@ -1,0 +1,42 @@
+<app-hero-banner
+  eyebrow="Contact Us"
+  title="We help you build a cleaner, safer environment"
+  subtitle="This page follows the same pattern as the reference website: intro, contact details, FAQs, and a final CTA."
+  primaryLabel="Get Free Site Visit"
+  secondaryLabel="Call Us"
+  image="assets/images/contact.jpg"
+></app-hero-banner>
+
+<section class="container contact-grid">
+  <div class="info-card">
+    <h3>Location</h3>
+    <p>No 108, Floor 1, Sample Center, Jeddah, Saudi Arabia</p>
+
+    <h3>Phones</h3>
+    <p>+966 100 000 0000</p>
+
+    <h3>Email</h3>
+    <p>info@example.com</p>
+  </div>
+
+  <div class="info-card">
+    <h3>Business Hours</h3>
+    <p>Sunday to Thursday</p>
+    <p>8:00 AM - 6:00 PM</p>
+
+    <h3>Emergency Support</h3>
+    <p>Available for priority clients in major cities.</p>
+  </div>
+</section>
+
+<section class="container">
+  <h2>Frequently Asked Questions</h2>
+  <app-faq-list [items]="data.faqs"></app-faq-list>
+</section>
+
+<app-contact-strip
+  eyebrow="Smart IPM programs"
+  title="Request a site survey"
+  subtitle="Use this area for your real lead generation action."
+  actionLabel="Request a Site Survey"
+></app-contact-strip>

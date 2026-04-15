@@ -1,0 +1,29 @@
+<app-hero-banner
+  eyebrow="Smart Waste Compactors"
+  title="Waste compactor solutions for cleaner and more efficient facilities"
+  subtitle="A reusable service landing page based on the same visual structure as the reference website."
+  primaryLabel="Get Consultation"
+  secondaryLabel="Learn More"
+  image="assets/images/service-waste.jpg"
+></app-hero-banner>
+
+<section class="container">
+  <app-section-title
+    eyebrow="Solution Areas"
+    title="Built for operational efficiency"
+    subtitle="Use these cards to present product types, benefits, and support services."
+  ></app-section-title>
+
+  <div class="grid">
+    @for (item of offerings; track item.title) {
+      <app-feature-card [title]="item.title" [description]="item.description"></app-feature-card>
+    }
+  </div>
+</section>
+
+<app-contact-strip
+  eyebrow="Interested in a rollout?"
+  title="Talk to our waste systems team"
+  subtitle="Replace this with your real sales or inquiry workflow."
+  actionLabel="Request Consultation"
+></app-contact-strip>
