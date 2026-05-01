@@ -2,7 +2,13 @@
   position: sticky;
   top: 0;
   z-index: 1000;
-  background: linear-gradient(90deg, #0b5ed7, #0a4fb4);
+  background: linear-gradient(
+    90deg,
+    #0a2a8f 0%,
+    #1d4ed8 40%,
+    #3b82f6 100%
+  );
+  
   color: #ffffff;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
   display: flex;
